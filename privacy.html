@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LanceLog</title>
+  <style>
+    :root {
+      --navy: #0f172a;
+      --accent: #c2410c;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 2.5rem 1.25rem;
+      border-bottom: 4px solid var(--accent);
+    }
+    header .wrap, main { max-width: 780px; margin: 0 auto; }
+    header h1 { margin: 0 0 0.35rem; font-size: 1.9rem; }
+    header p { margin: 0; color: #cbd5e1; font-size: 0.95rem; }
+    nav { margin-top: 1rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+    nav a { color: #fdba74; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    nav a:hover { text-decoration: underline; }
+    main { padding: 2rem 1.25rem 3.5rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    h2 {
+      color: var(--navy);
+      font-size: 1.2rem;
+      margin: 1.8rem 0 0.6rem;
+      padding-bottom: 0.3rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h2:first-of-type { margin-top: 0; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.4rem; }
+    a { color: var(--accent); }
+    .callout {
+      background: #fff7ed;
+      border-left: 4px solid var(--accent);
+      padding: 0.9rem 1rem;
+      border-radius: 6px;
+      margin: 1rem 0;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>LanceLog Privacy Policy</h1>
+      <p>Effective Date: December 29, 2026 &middot; App ID: com.lancelog.app</p>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="#delete-account">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <p>
+        This Privacy Policy explains how <strong>Lee Tsz Chung</strong> ("we," "us," or "our"), developer of the
+        <strong>LanceLog</strong> mobile application (<code>com.lancelog.app</code>), collects, uses, stores, and shares
+        information when you use the app. By using LanceLog, you agree to the practices described below.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <ul>
+        <li><strong>Local-First Business &amp; Field Records:</strong> In Guest mode (and locally on your device), job logs, calendar entries, saved clients, invoices, monthly usage counters, job photos, custom business logos, and payment QR codes you choose to enter are stored on your device.</li>
+        <li><strong>Account &amp; Cloud Sync Data (Optional):</strong> If you choose to sign in using Firebase Authentication, we process your sign-in credentials (such as email address and unique user ID) and the business records you choose to sync so your data and subscription entitlements stay available across devices.</li>
+        <li><strong>Voice Notes &amp; Pasted Client Chats (AI Parsing):</strong> When you actively use the Voice Capture or Import Chat features, your audio input or pasted text is transmitted securely to our AI parsing service to extract structured job or invoice fields (such as client name, date, hours, and rate).</li>
+        <li><strong>Subscription &amp; Entitlement Information:</strong> Subscriptions are processed through Google Play Billing and managed through RevenueCat. We receive purchase status, subscription tier, renewal/expiration dates, and an app user identifier (anonymous or linked to your signed-in account). We do <strong>not</strong> collect or store your full credit card or bank account details.</li>
+        <li><strong>Device, Security &amp; Diagnostics Data:</strong> Basic technical data (such as app version, operating system version, crash or error logs, and app integrity signals) may be processed to keep LanceLog secure, prevent abuse of AI quotas, and fix bugs.</li>
+      </ul>
+
+      <h2>2. Permissions We Request</h2>
+      <ul>
+        <li><strong>Microphone:</strong> Used only when you tap to record a voice note for Voice Capture AI parsing.</li>
+        <li><strong>Photos / Media Picker:</strong> Used only when you attach job photos, upload a business logo, or add a payment QR code to your invoices.</li>
+      </ul>
+
+      <h2>3. How We Use Information</h2>
+      <ul>
+        <li>Provide, operate, and maintain field logging, calendar tracking, PDF invoice generation, and CSV exports.</li>
+        <li>Parse voice notes and pasted chat text into draft job and invoice records when requested by you.</li>
+        <li>Authenticate your account, enforce Free-tier quotas, and unlock LanceLog Pro features via RevenueCat.</li>
+        <li>Protect service integrity, prevent fraud or automated abuse, and respond to support requests.</li>
+      </ul>
+      <p>We do <strong>not</strong> sell your personal information or use your client records for third-party advertising.</p>
+
+      <h2>4. Third-Party Service Providers</h2>
+      <p>LanceLog relies on trusted service providers to deliver specific features. Each provider processes data under its own terms and privacy policy:</p>
+      <ul>
+        <li><strong>Google Firebase</strong> (authentication, cloud storage/sync, and app security/App Check): <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        <li><strong>Google Gemini AI</strong> (AI parsing of voice and pasted chat inputs you submit): <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        <li><strong>RevenueCat</strong> (subscription entitlement verification and paywall delivery): <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy Policy</a></li>
+        <li><strong>Google Play Billing</strong> (payment processing, renewals, and refunds): <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+      </ul>
+
+      <h2>5. Your Clients' Data</h2>
+      <p>
+        If you enter or paste details about your own clients (such as names, phone numbers, messages, or job locations) into LanceLog,
+        you are responsible for ensuring you have the right or permission to store and process that information. Please avoid submitting
+        unnecessary sensitive personal information (such as government IDs or payment card numbers) in voice notes or pasted chats.
+      </p>
+
+      <h2>6. Data Retention &amp; Security</h2>
+      <p>
+        We use industry-standard encryption in transit (HTTPS/TLS) and platform security controls to help protect your data.
+        No electronic storage or transmission method is guaranteed to be completely secure. Local guest records remain on your device
+        until you delete them, clear app storage, or uninstall the app. Cloud-synced account records are generally retained while your
+        account remains active, unless you request deletion as described below.
+      </p>
+
+      <h2 id="delete-account">7. Account &amp; Data Deletion</h2>
+      <div class="callout">
+        <strong>How to delete your LanceLog data:</strong>
+        <ul>
+          <li><strong>Guest / Local Data:</strong> Delete individual entries inside the app, clear LanceLog's app data in Android Settings, or uninstall the app.</li>
+          <li><strong>Signed-In Account &amp; Cloud Data:</strong> Use any in-app account deletion option when available, or email <a href="mailto:lancelog.support@gmail.com?subject=Delete%20LanceLog%20Account">lancelog.support@gmail.com</a> from your registered email address with the subject line <strong>"Delete LanceLog Account"</strong>.</li>
+        </ul>
+        <p style="margin-bottom:0;">
+          Verified deletion requests are typically processed within 30 days, removing your authentication profile and associated cloud-synced records
+          (except limited records we may be required to retain by law, security, or payment providers). Deleting your LanceLog account does
+          <strong>not</strong> automatically cancel an active Google Play subscription—cancel subscriptions directly in <strong>Google Play Store &rarr; Payments &amp; subscriptions &rarr; Subscriptions</strong>.
+        </p>
+      </div>
+
+      <h2>8. International Transfers</h2>
+      <p>
+        LanceLog is operated from Hong Kong. Our service providers (including Google and RevenueCat) may process data on servers located
+        outside your country or region, including the United States and other jurisdictions with different data protection laws.
+      </p>
+
+      <h2>9. Your Rights</h2>
+      <p>
+        Depending on where you live (including under Hong Kong's Personal Data (Privacy) Ordinance, GDPR/UK GDPR, or applicable US state privacy laws),
+        you may have the right to request access to, correction of, deletion of, or restriction of your personal data, or to withdraw consent
+        where processing relies on consent. To exercise these rights, contact us at <a href="mailto:lancelog.support@gmail.com">lancelog.support@gmail.com</a>.
+      </p>
+
+      <h2>10. Children's Privacy</h2>
+      <p>
+        LanceLog is designed for working adults, freelancers, tutors, and tradespeople and is not intended for children under 13
+        (or a higher minimum age where required by local law). We do not knowingly collect personal information from children.
+        If you believe a child has provided personal data to us, please contact us so we can delete it.
+      </p>
+
+      <h2>11. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy as LanceLog evolves or legal requirements change. Updates will be posted on this page with a revised
+        effective date. Continued use of LanceLog after an update indicates acceptance of the revised policy.
+      </p>
+
+      <h2>12. Contact Us</h2>
+      <p>
+        Developer: Lee Tsz Chung (Hong Kong)<br />
+        Email: <a href="mailto:lancelog.support@gmail.com">lancelog.support@gmail.com</a>
+      </p>
+    </div>
+
+    <footer>&copy; 2026 LanceLog &middot; Lee Tsz Chung</footer>
+  </main>
+</body>
+</html>
